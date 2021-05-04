@@ -1,1 +1,1 @@
-Welcome to the cinematica_juego wiki!
+El wiki de la práctica se encuentra en el link de la derecha ---->
